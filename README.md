@@ -1,16 +1,21 @@
-## Hi there 👋
+# ES UN PLACER QUE ESTES EN MI REPOSITORIO 
 
-<!--
-**javierjochoa5/javierjochoa5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy Javier Ochoa un futuro administrador de empresas orientado en la analitica de datos, inteligencia de negocios y ciencia de datos.
 
-Here are some ideas to get you started:
+Aqui encontraras distintos proyectos que con el tiempo ire mejorando y demostrando que es lo que logro con ellos 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## HERRAMIENTAS 
+
+- Git y Github
+- SQL y PostgreSQl
+- R: Estadistica avanzada con graficos
+- Excel y Power BI
+- Python: Machine learning e inteligencia artificial
+
+## PROYECTOS
+
+
+
+## CONTACTOS 
+
+proximamente
